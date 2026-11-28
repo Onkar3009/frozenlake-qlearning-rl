@@ -20,3 +20,7 @@ python -m venv .venv
 ```
 
 Open the local address printed by Streamlit. Subsequent sessions can skip installation and training after artifacts exist.
+
+## Measured evaluation
+
+After 3,000 non-slippery training episodes, the trained agent reached the goal 100 times in 100 evaluation episodes. The random agent reached it 0 times in 100 episodes (seed 42).
