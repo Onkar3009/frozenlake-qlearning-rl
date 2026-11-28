@@ -1,0 +1,5 @@
+# Simulation, numerical tables and dashboard dependencies
+gymnasium>=1,<2
+numpy>=1.26,<3
+streamlit>=1.45,<2
+pandas>=2.2,<4
